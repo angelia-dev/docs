@@ -144,3 +144,7 @@ nav:
       - Watch file: reference/watch-file.md
       - Instance configuration: reference/configuration.md
       - Command line: reference/cli.md
+
+# Page views, counted without cookies on the author's server (see assets/hit.js).
+extra_javascript:
+  - assets/hit.js
